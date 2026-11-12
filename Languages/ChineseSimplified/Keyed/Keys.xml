@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/TKS_HaulAfterHarvest -->
+<LanguageData>
+	<TKSHaulAfterHarvestRadius>搜索半径：{0} 格</TKSHaulAfterHarvestRadius>
+	<TKSHaulAfterHarvestRadiusToolTip>收获结束时，在殖民者周围多远的范围内寻找可搬运的东西。</TKSHaulAfterHarvestRadiusToolTip>
+	<TKSHaulAfterHarvestSameWorkDistance>同类工作超过此距离时先搬运：{0} 格</TKSHaulAfterHarvestSameWorkDistance>
+	<TKSHaulAfterHarvestSameWorkDistanceToolTip>如果殖民者的下一项工作是同类工作，但距离超过此值，他们会先搬运附近的东西再走过去。</TKSHaulAfterHarvestSameWorkDistanceToolTip>
+	<TKSHaulAfterHarvestEnablePlants>对植物启用</TKSHaulAfterHarvestEnablePlants>
+	<TKSHaulAfterHarvestEnablePlantsToolTip>收获作物和其他植物后，搬运附近的东西。</TKSHaulAfterHarvestEnablePlantsToolTip>
+	<TKSHaulAfterHarvestIncludeTrees>对树木启用</TKSHaulAfterHarvestIncludeTrees>
+	<TKSHaulAfterHarvestIncludeTreesToolTip>割除植物和砍伐树木后，搬运附近的东西。</TKSHaulAfterHarvestIncludeTreesToolTip>
+	<TKSHaulAfterHarvestEnableAnimals>对动物启用</TKSHaulAfterHarvestEnableAnimals>
+	<TKSHaulAfterHarvestEnableAnimalsToolTip>给动物挤奶或剪毛后，搬运附近的东西。</TKSHaulAfterHarvestEnableAnimalsToolTip>
+	<TKSHaulAfterHarvestEnableMining>对采矿启用</TKSHaulAfterHarvestEnableMining>
+	<TKSHaulAfterHarvestEnableMiningToolTip>采矿后搬运附近的东西。附近的石块也会被搬运（无需标记），只要有储存区接收它们。</TKSHaulAfterHarvestEnableMiningToolTip>
+	<TKSHaulAfterHarvestEnableDeconstruct>对拆除启用</TKSHaulAfterHarvestEnableDeconstruct>
+	<TKSHaulAfterHarvestEnableDeconstructToolTip>连续拆除建筑后，搬运附近的东西。</TKSHaulAfterHarvestEnableDeconstructToolTip>
+	<TKSHaulAfterHarvestEnableStrip>对剥除启用</TKSHaulAfterHarvestEnableStrip>
+	<TKSHaulAfterHarvestEnableStripToolTip>连续剥除尸体或倒地小人的装备后，搬运附近的东西。</TKSHaulAfterHarvestEnableStripToolTip>
+	<TKSHaulAfterHarvestEnableSkulls>对取出头骨启用</TKSHaulAfterHarvestEnableSkulls>
+	<TKSHaulAfterHarvestEnableSkullsToolTip>连续取出头骨后，搬运附近的东西。</TKSHaulAfterHarvestEnableSkullsToolTip>
+	<TKSHaulAfterHarvestEnableFishing>对钓鱼启用</TKSHaulAfterHarvestEnableFishing>
+	<TKSHaulAfterHarvestEnableFishingToolTip>连续钓鱼后，搬运附近的东西。</TKSHaulAfterHarvestEnableFishingToolTip>
+	<TKSHaulAfterHarvestRequireHauling>仅限分配了搬运工作的殖民者</TKSHaulAfterHarvestRequireHauling>
+	<TKSHaulAfterHarvestRequireHaulingToolTip>关闭了搬运工作的殖民者会直接回去做其他工作。</TKSHaulAfterHarvestRequireHaulingToolTip>
+	<TKSHaulAfterHarvestZone>收获后搬运</TKSHaulAfterHarvestZone>
+	<TKSHaulAfterHarvestZoneDesc>殖民者在此区域完成收获或割除后，会先把附近的东西搬运到储存处再继续。关闭后他们会直接继续工作。</TKSHaulAfterHarvestZoneDesc>
+</LanguageData>

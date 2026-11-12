@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/TKS_HaulAfterHarvest -->
+<LanguageData>
+	<TKSHaulAfterHarvestRadius>Suchradius: {0} Felder</TKSHaulAfterHarvestRadius>
+	<TKSHaulAfterHarvestRadiusToolTip>Wie weit um den Kolonisten nach etwas zum Tragen gesucht wird, wenn eine Ernte endet.</TKSHaulAfterHarvestRadiusToolTip>
+	<TKSHaulAfterHarvestSameWorkDistance>Vor gleicher Arbeit weiter als {0} Felder erst transportieren</TKSHaulAfterHarvestSameWorkDistance>
+	<TKSHaulAfterHarvestSameWorkDistanceToolTip>Ist die nächste Aufgabe des Kolonisten dieselbe Arbeit, aber weiter weg als dieser Wert, bringt er erst etwas in der Nähe weg.</TKSHaulAfterHarvestSameWorkDistanceToolTip>
+	<TKSHaulAfterHarvestEnablePlants>Für Pflanzen aktivieren</TKSHaulAfterHarvestEnablePlants>
+	<TKSHaulAfterHarvestEnablePlantsToolTip>Nach dem Ernten von Feldfrüchten und anderen Pflanzen etwas in der Nähe wegbringen.</TKSHaulAfterHarvestEnablePlantsToolTip>
+	<TKSHaulAfterHarvestIncludeTrees>Für Bäume aktivieren</TKSHaulAfterHarvestIncludeTrees>
+	<TKSHaulAfterHarvestIncludeTreesToolTip>Nach dem Schneiden von Pflanzen und Fällen von Bäumen etwas in der Nähe wegbringen.</TKSHaulAfterHarvestIncludeTreesToolTip>
+	<TKSHaulAfterHarvestEnableAnimals>Für Tiere aktivieren</TKSHaulAfterHarvestEnableAnimals>
+	<TKSHaulAfterHarvestEnableAnimalsToolTip>Nach dem Melken oder Scheren eines Tieres etwas in der Nähe wegbringen.</TKSHaulAfterHarvestEnableAnimalsToolTip>
+	<TKSHaulAfterHarvestEnableMining>Für Bergbau aktivieren</TKSHaulAfterHarvestEnableMining>
+	<TKSHaulAfterHarvestEnableMiningToolTip>Nach dem Abbauen etwas in der Nähe wegbringen. Felsbrocken in der Nähe werden auch ohne Markierung weggebracht, wenn eine Lagerzone sie annimmt.</TKSHaulAfterHarvestEnableMiningToolTip>
+	<TKSHaulAfterHarvestEnableDeconstruct>Für Abriss aktivieren</TKSHaulAfterHarvestEnableDeconstruct>
+	<TKSHaulAfterHarvestEnableDeconstructToolTip>Nach einer Reihe von Abrissen etwas in der Nähe wegbringen.</TKSHaulAfterHarvestEnableDeconstructToolTip>
+	<TKSHaulAfterHarvestEnableStrip>Für Entkleiden aktivieren</TKSHaulAfterHarvestEnableStrip>
+	<TKSHaulAfterHarvestEnableStripToolTip>Nach dem Entkleiden mehrerer Leichen oder kampfunfähiger Pawns etwas in der Nähe wegbringen.</TKSHaulAfterHarvestEnableStripToolTip>
+	<TKSHaulAfterHarvestEnableSkulls>Für Schädelentnahme aktivieren</TKSHaulAfterHarvestEnableSkulls>
+	<TKSHaulAfterHarvestEnableSkullsToolTip>Nach einer Reihe von Schädelentnahmen etwas in der Nähe wegbringen.</TKSHaulAfterHarvestEnableSkullsToolTip>
+	<TKSHaulAfterHarvestEnableFishing>Für Fischen aktivieren</TKSHaulAfterHarvestEnableFishing>
+	<TKSHaulAfterHarvestEnableFishingToolTip>Nach einer Reihe von Fischfängen etwas in der Nähe wegbringen.</TKSHaulAfterHarvestEnableFishingToolTip>
+	<TKSHaulAfterHarvestRequireHauling>Nur Kolonisten mit Transport-Arbeit</TKSHaulAfterHarvestRequireHauling>
+	<TKSHaulAfterHarvestRequireHaulingToolTip>Kolonisten, bei denen Transport ausgeschaltet ist, gehen direkt zu ihrer anderen Arbeit zurück.</TKSHaulAfterHarvestRequireHaulingToolTip>
+	<TKSHaulAfterHarvestZone>Nach der Ernte wegbringen</TKSHaulAfterHarvestZone>
+	<TKSHaulAfterHarvestZoneDesc>Wenn ein Kolonist in dieser Zone mit Ernten oder Schneiden fertig ist, bringt er erst etwas in der Nähe ins Lager, bevor er weitermacht. Ausschalten, damit er direkt weitermacht.</TKSHaulAfterHarvestZoneDesc>
+</LanguageData>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/TKS_HaulAfterHarvest -->
+<LanguageData>
+	<TKSHaulAfterHarvestRadius>Радиус поиска: {0} клеток</TKSHaulAfterHarvestRadius>
+	<TKSHaulAfterHarvestRadiusToolTip>Как далеко от поселенца искать, что отнести, когда сбор урожая закончен.</TKSHaulAfterHarvestRadiusToolTip>
+	<TKSHaulAfterHarvestSameWorkDistance>Сначала относить, если та же работа дальше: {0} клеток</TKSHaulAfterHarvestSameWorkDistance>
+	<TKSHaulAfterHarvestSameWorkDistanceToolTip>Если следующая задача поселенца — та же работа, но дальше этого расстояния, он сначала относит что-нибудь поблизости.</TKSHaulAfterHarvestSameWorkDistanceToolTip>
+	<TKSHaulAfterHarvestEnablePlants>Включить для растений</TKSHaulAfterHarvestEnablePlants>
+	<TKSHaulAfterHarvestEnablePlantsToolTip>Относить что-нибудь поблизости после сбора урожая и других растений.</TKSHaulAfterHarvestEnablePlantsToolTip>
+	<TKSHaulAfterHarvestIncludeTrees>Включить для деревьев</TKSHaulAfterHarvestIncludeTrees>
+	<TKSHaulAfterHarvestIncludeTreesToolTip>Относить что-нибудь поблизости после срезания растений и рубки деревьев.</TKSHaulAfterHarvestIncludeTreesToolTip>
+	<TKSHaulAfterHarvestEnableAnimals>Включить для животных</TKSHaulAfterHarvestEnableAnimals>
+	<TKSHaulAfterHarvestEnableAnimalsToolTip>Относить что-нибудь поблизости после дойки или стрижки животного.</TKSHaulAfterHarvestEnableAnimalsToolTip>
+	<TKSHaulAfterHarvestEnableMining>Включить для добычи</TKSHaulAfterHarvestEnableMining>
+	<TKSHaulAfterHarvestEnableMiningToolTip>Относить что-нибудь поблизости после добычи. Ближайшие каменные глыбы тоже относятся, без пометки, если их принимает склад.</TKSHaulAfterHarvestEnableMiningToolTip>
+	<TKSHaulAfterHarvestEnableDeconstruct>Включить для разборки</TKSHaulAfterHarvestEnableDeconstruct>
+	<TKSHaulAfterHarvestEnableDeconstructToolTip>Относить что-нибудь поблизости после разборки нескольких построек.</TKSHaulAfterHarvestEnableDeconstructToolTip>
+	<TKSHaulAfterHarvestEnableStrip>Включить для раздевания</TKSHaulAfterHarvestEnableStrip>
+	<TKSHaulAfterHarvestEnableStripToolTip>Относить что-нибудь поблизости после раздевания нескольких трупов или недееспособных пешек.</TKSHaulAfterHarvestEnableStripToolTip>
+	<TKSHaulAfterHarvestEnableSkulls>Включить для извлечения черепов</TKSHaulAfterHarvestEnableSkulls>
+	<TKSHaulAfterHarvestEnableSkullsToolTip>Относить что-нибудь поблизости после извлечения нескольких черепов.</TKSHaulAfterHarvestEnableSkullsToolTip>
+	<TKSHaulAfterHarvestEnableFishing>Включить для рыбалки</TKSHaulAfterHarvestEnableFishing>
+	<TKSHaulAfterHarvestEnableFishingToolTip>Относить что-нибудь поблизости после рыбалки.</TKSHaulAfterHarvestEnableFishingToolTip>
+	<TKSHaulAfterHarvestRequireHauling>Только поселенцы с работой носильщика</TKSHaulAfterHarvestRequireHauling>
+	<TKSHaulAfterHarvestRequireHaulingToolTip>Поселенцы с выключенной работой носильщика сразу возвращаются к другой работе.</TKSHaulAfterHarvestRequireHaulingToolTip>
+	<TKSHaulAfterHarvestZone>Относить после сбора</TKSHaulAfterHarvestZone>
+	<TKSHaulAfterHarvestZoneDesc>Когда поселенец заканчивает сбор или срезание в этой области, он сначала относит что-нибудь поблизости на склад. Выключите, чтобы он сразу шёл дальше.</TKSHaulAfterHarvestZoneDesc>
+</LanguageData>

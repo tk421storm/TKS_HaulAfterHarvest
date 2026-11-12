@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/TKS_HaulAfterHarvest -->
+<LanguageData>
+	<TKSHaulAfterHarvestRadius>Promień wyszukiwania: {0} pól</TKSHaulAfterHarvestRadius>
+	<TKSHaulAfterHarvestRadiusToolTip>Jak daleko od kolonisty szukać czegoś do przeniesienia po zakończeniu zbiorów.</TKSHaulAfterHarvestRadiusToolTip>
+	<TKSHaulAfterHarvestSameWorkDistance>Przenoś przed tą samą pracą dalej niż: {0} pól</TKSHaulAfterHarvestSameWorkDistance>
+	<TKSHaulAfterHarvestSameWorkDistanceToolTip>Gdy następne zadanie kolonisty to ta sama praca, ale dalej niż ta odległość, najpierw przenosi coś z okolicy.</TKSHaulAfterHarvestSameWorkDistanceToolTip>
+	<TKSHaulAfterHarvestEnablePlants>Włącz dla roślin</TKSHaulAfterHarvestEnablePlants>
+	<TKSHaulAfterHarvestEnablePlantsToolTip>Przenieś coś z okolicy po zebraniu plonów i innych roślin.</TKSHaulAfterHarvestEnablePlantsToolTip>
+	<TKSHaulAfterHarvestIncludeTrees>Włącz dla drzew</TKSHaulAfterHarvestIncludeTrees>
+	<TKSHaulAfterHarvestIncludeTreesToolTip>Przenieś coś z okolicy po ścinaniu roślin i drzew.</TKSHaulAfterHarvestIncludeTreesToolTip>
+	<TKSHaulAfterHarvestEnableAnimals>Włącz dla zwierząt</TKSHaulAfterHarvestEnableAnimals>
+	<TKSHaulAfterHarvestEnableAnimalsToolTip>Przenieś coś z okolicy po wydojeniu lub ostrzyżeniu zwierzęcia.</TKSHaulAfterHarvestEnableAnimalsToolTip>
+	<TKSHaulAfterHarvestEnableMining>Włącz dla górnictwa</TKSHaulAfterHarvestEnableMining>
+	<TKSHaulAfterHarvestEnableMiningToolTip>Przenieś coś z okolicy po wydobyciu. Pobliskie kamienie też są przenoszone, bez oznaczania, jeśli przyjmie je składowisko.</TKSHaulAfterHarvestEnableMiningToolTip>
+	<TKSHaulAfterHarvestEnableDeconstruct>Włącz dla rozbiórki</TKSHaulAfterHarvestEnableDeconstruct>
+	<TKSHaulAfterHarvestEnableDeconstructToolTip>Przenieś coś z okolicy po serii rozbiórek.</TKSHaulAfterHarvestEnableDeconstructToolTip>
+	<TKSHaulAfterHarvestEnableStrip>Włącz dla rozbierania</TKSHaulAfterHarvestEnableStrip>
+	<TKSHaulAfterHarvestEnableStripToolTip>Przenieś coś z okolicy po rozebraniu kilku zwłok lub powalonych pionków.</TKSHaulAfterHarvestEnableStripToolTip>
+	<TKSHaulAfterHarvestEnableSkulls>Włącz dla wydobywania czaszek</TKSHaulAfterHarvestEnableSkulls>
+	<TKSHaulAfterHarvestEnableSkullsToolTip>Przenieś coś z okolicy po serii wydobywania czaszek.</TKSHaulAfterHarvestEnableSkullsToolTip>
+	<TKSHaulAfterHarvestEnableFishing>Włącz dla łowienia ryb</TKSHaulAfterHarvestEnableFishing>
+	<TKSHaulAfterHarvestEnableFishingToolTip>Przenieś coś z okolicy po serii połowów.</TKSHaulAfterHarvestEnableFishingToolTip>
+	<TKSHaulAfterHarvestRequireHauling>Tylko koloniści przydzieleni do noszenia</TKSHaulAfterHarvestRequireHauling>
+	<TKSHaulAfterHarvestRequireHaulingToolTip>Koloniści z wyłączoną pracą tragarza wracają prosto do innej pracy.</TKSHaulAfterHarvestRequireHaulingToolTip>
+	<TKSHaulAfterHarvestZone>Przenoś po zbiorach</TKSHaulAfterHarvestZone>
+	<TKSHaulAfterHarvestZoneDesc>Gdy kolonista skończy zbierać lub ścinać w tej strefie, przed pójściem dalej przenosi coś z okolicy do magazynu. Wyłącz, aby od razu szedł dalej.</TKSHaulAfterHarvestZoneDesc>
+</LanguageData>

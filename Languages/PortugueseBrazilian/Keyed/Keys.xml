@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/TKS_HaulAfterHarvest -->
+<LanguageData>
+	<TKSHaulAfterHarvestRadius>Raio de busca: {0} células</TKSHaulAfterHarvestRadius>
+	<TKSHaulAfterHarvestRadiusToolTip>Até que distância do colono procurar algo para transportar quando uma colheita termina.</TKSHaulAfterHarvestRadiusToolTip>
+	<TKSHaulAfterHarvestSameWorkDistance>Transportar antes do mesmo trabalho além de: {0} células</TKSHaulAfterHarvestSameWorkDistance>
+	<TKSHaulAfterHarvestSameWorkDistanceToolTip>Quando o próximo trabalho do colono é do mesmo tipo, mas mais longe que isso, ele transporta algo próximo antes de ir até lá.</TKSHaulAfterHarvestSameWorkDistanceToolTip>
+	<TKSHaulAfterHarvestEnablePlants>Ativar para plantas</TKSHaulAfterHarvestEnablePlants>
+	<TKSHaulAfterHarvestEnablePlantsToolTip>Transportar algo próximo depois de colher plantações e outras plantas.</TKSHaulAfterHarvestEnablePlantsToolTip>
+	<TKSHaulAfterHarvestIncludeTrees>Ativar para árvores</TKSHaulAfterHarvestIncludeTrees>
+	<TKSHaulAfterHarvestIncludeTreesToolTip>Transportar algo próximo depois de cortar plantas e derrubar árvores.</TKSHaulAfterHarvestIncludeTreesToolTip>
+	<TKSHaulAfterHarvestEnableAnimals>Ativar para animais</TKSHaulAfterHarvestEnableAnimals>
+	<TKSHaulAfterHarvestEnableAnimalsToolTip>Transportar algo próximo depois de ordenhar ou tosquiar um animal.</TKSHaulAfterHarvestEnableAnimalsToolTip>
+	<TKSHaulAfterHarvestEnableMining>Ativar para mineração</TKSHaulAfterHarvestEnableMining>
+	<TKSHaulAfterHarvestEnableMiningToolTip>Transportar algo próximo depois de minerar. Pedaços de rocha próximos também são transportados, sem marcação, se uma zona de estoque os aceitar.</TKSHaulAfterHarvestEnableMiningToolTip>
+	<TKSHaulAfterHarvestEnableDeconstruct>Ativar para desconstrução</TKSHaulAfterHarvestEnableDeconstruct>
+	<TKSHaulAfterHarvestEnableDeconstructToolTip>Transportar algo próximo depois de uma série de desconstruções.</TKSHaulAfterHarvestEnableDeconstructToolTip>
+	<TKSHaulAfterHarvestEnableStrip>Ativar para despir</TKSHaulAfterHarvestEnableStrip>
+	<TKSHaulAfterHarvestEnableStripToolTip>Transportar algo próximo depois de despir vários cadáveres ou peões caídos.</TKSHaulAfterHarvestEnableStripToolTip>
+	<TKSHaulAfterHarvestEnableSkulls>Ativar para extração de crânios</TKSHaulAfterHarvestEnableSkulls>
+	<TKSHaulAfterHarvestEnableSkullsToolTip>Transportar algo próximo depois de uma série de extrações de crânios.</TKSHaulAfterHarvestEnableSkullsToolTip>
+	<TKSHaulAfterHarvestEnableFishing>Ativar para pesca</TKSHaulAfterHarvestEnableFishing>
+	<TKSHaulAfterHarvestEnableFishingToolTip>Transportar algo próximo depois de uma série de pescarias.</TKSHaulAfterHarvestEnableFishingToolTip>
+	<TKSHaulAfterHarvestRequireHauling>Somente colonos designados para transporte</TKSHaulAfterHarvestRequireHauling>
+	<TKSHaulAfterHarvestRequireHaulingToolTip>Colonos com o trabalho de transporte desligado voltam direto ao seu outro trabalho.</TKSHaulAfterHarvestRequireHaulingToolTip>
+	<TKSHaulAfterHarvestZone>Transportar após a colheita</TKSHaulAfterHarvestZone>
+	<TKSHaulAfterHarvestZoneDesc>Quando um colono termina de colher ou cortar nesta zona, ele transporta algo próximo para o estoque antes de seguir. Desligue para que ele siga direto.</TKSHaulAfterHarvestZoneDesc>
+</LanguageData>

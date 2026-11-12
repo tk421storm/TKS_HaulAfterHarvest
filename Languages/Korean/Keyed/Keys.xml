@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Machine-drafted translation, aligned with the official RimWorld wording for key terms but not reviewed by a native speaker.
+     Corrections are welcome: https://github.com/tk421storm/TKS_HaulAfterHarvest -->
+<LanguageData>
+	<TKSHaulAfterHarvestRadius>검색 반경: {0}칸</TKSHaulAfterHarvestRadius>
+	<TKSHaulAfterHarvestRadiusToolTip>수확이 끝났을 때 정착민 주변 얼마나 먼 곳까지 운반할 것을 찾을지 정합니다.</TKSHaulAfterHarvestRadiusToolTip>
+	<TKSHaulAfterHarvestSameWorkDistance>같은 작업이 {0}칸보다 멀면 먼저 운반</TKSHaulAfterHarvestSameWorkDistance>
+	<TKSHaulAfterHarvestSameWorkDistanceToolTip>정착민의 다음 작업이 같은 종류의 작업이지만 이 거리보다 멀면, 걸어가기 전에 근처의 물건을 먼저 운반합니다.</TKSHaulAfterHarvestSameWorkDistanceToolTip>
+	<TKSHaulAfterHarvestEnablePlants>식물에 사용</TKSHaulAfterHarvestEnablePlants>
+	<TKSHaulAfterHarvestEnablePlantsToolTip>작물과 다른 식물을 수확한 뒤 근처의 물건을 운반합니다.</TKSHaulAfterHarvestEnablePlantsToolTip>
+	<TKSHaulAfterHarvestIncludeTrees>나무에 사용</TKSHaulAfterHarvestIncludeTrees>
+	<TKSHaulAfterHarvestIncludeTreesToolTip>식물을 베거나 나무를 벌목한 뒤 근처의 물건을 운반합니다.</TKSHaulAfterHarvestIncludeTreesToolTip>
+	<TKSHaulAfterHarvestEnableAnimals>동물에 사용</TKSHaulAfterHarvestEnableAnimals>
+	<TKSHaulAfterHarvestEnableAnimalsToolTip>동물의 젖을 짜거나 털을 깎은 뒤 근처의 물건을 운반합니다.</TKSHaulAfterHarvestEnableAnimalsToolTip>
+	<TKSHaulAfterHarvestEnableMining>채굴에 사용</TKSHaulAfterHarvestEnableMining>
+	<TKSHaulAfterHarvestEnableMiningToolTip>채굴한 뒤 근처의 물건을 운반합니다. 저장구역이 받아 준다면 근처의 바위 조각도 표시 없이 운반합니다.</TKSHaulAfterHarvestEnableMiningToolTip>
+	<TKSHaulAfterHarvestEnableDeconstruct>해체에 사용</TKSHaulAfterHarvestEnableDeconstruct>
+	<TKSHaulAfterHarvestEnableDeconstructToolTip>건물을 연달아 해체한 뒤 근처의 물건을 운반합니다.</TKSHaulAfterHarvestEnableDeconstructToolTip>
+	<TKSHaulAfterHarvestEnableStrip>벗기기에 사용</TKSHaulAfterHarvestEnableStrip>
+	<TKSHaulAfterHarvestEnableStripToolTip>시체나 쓰러진 폰의 장비를 연달아 벗긴 뒤 근처의 물건을 운반합니다.</TKSHaulAfterHarvestEnableStripToolTip>
+	<TKSHaulAfterHarvestEnableSkulls>두개골 적출에 사용</TKSHaulAfterHarvestEnableSkulls>
+	<TKSHaulAfterHarvestEnableSkullsToolTip>두개골을 연달아 적출한 뒤 근처의 물건을 운반합니다.</TKSHaulAfterHarvestEnableSkullsToolTip>
+	<TKSHaulAfterHarvestEnableFishing>낚시에 사용</TKSHaulAfterHarvestEnableFishing>
+	<TKSHaulAfterHarvestEnableFishingToolTip>낚시를 연달아 한 뒤 근처의 물건을 운반합니다.</TKSHaulAfterHarvestEnableFishingToolTip>
+	<TKSHaulAfterHarvestRequireHauling>운반 작업이 지정된 정착민만</TKSHaulAfterHarvestRequireHauling>
+	<TKSHaulAfterHarvestRequireHaulingToolTip>운반 작업이 꺼진 정착민은 바로 다른 작업으로 돌아갑니다.</TKSHaulAfterHarvestRequireHaulingToolTip>
+	<TKSHaulAfterHarvestZone>수확 후 운반</TKSHaulAfterHarvestZone>
+	<TKSHaulAfterHarvestZoneDesc>정착민이 이 구역에서 수확이나 베기를 마치면, 다음으로 넘어가기 전에 근처의 물건을 저장소로 운반합니다. 끄면 바로 다음 작업으로 넘어갑니다.</TKSHaulAfterHarvestZoneDesc>
+</LanguageData>
